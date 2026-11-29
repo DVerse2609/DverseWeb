@@ -1,5 +1,45 @@
 [
   {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29T21:54:57Z",
+    "snippet": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
+  },
+  {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "source": "The Verge AI",
+    "date": "2026-11-29T21:43:48Z",
+    "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200"
+  },
+  {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29T21:29:31Z",
+    "snippet": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675"
+  },
+  {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "source": "TechCrunch AI",
+    "date": "2026-11-29T15:36:00Z",
+    "snippet": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+  },
+  {
+    "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
+    "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
+    "source": "ZDNet AI",
+    "date": "2026-11-29T15:00:00Z",
+    "snippet": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1376358867.jpg"
+  },
+  {
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "source": "TechCrunch AI",
@@ -296,30 +336,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800"
   },
   {
-    "title": "Even the best AI agents struggle with everyday life",
-    "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24T21:33:29Z",
-    "snippet": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2296543552.jpg?w=1024"
-  },
-  {
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24T21:32:38Z",
-    "snippet": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-walmart.png?w=1200"
-  },
-  {
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-    "source": "TechCrunch AI",
-    "date": "2026-11-24T21:19:52Z",
-    "snippet": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/01-maple-hero-chargebacks-photo-16x9-1.png?resize=1200,675"
-  },
-  {
     "title": "I gave Gemini access to my Wallet, and it immediately started saving me money",
     "url": "https://www.zdnet.com/innovation/gemini-wallet-personal-intelligence/",
     "source": "ZDNet AI",
@@ -350,14 +366,6 @@
     "date": "2026-11-24T18:54:41Z",
     "snippet": "Say goodbye to accidentally silencing your alarms.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/4b53d313-b3d5-48a2-b812-ffe468e67652.jpg"
-  },
-  {
-    "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-    "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-    "source": "The Verge AI",
-    "date": "2026-11-24T18:15:00Z",
-    "snippet": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&strip=all&crop=20.043648851915%2C0%2C79.914576075467%2C100&w=1200"
   },
   {
     "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
@@ -606,14 +614,6 @@
     "date": "2026-11-18T13:46:55Z",
     "snippet": "I’ve been using Ubuntu 27.04, and the speed boost is noticeable. Here’s what else is coming.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/tenacioushero.jpg"
-  },
-  {
-    "title": "Microsoft’s new Licensed Weights lets businesses customize AI models with their own data",
-    "url": "https://www.zdnet.com/innovation/microsoft-licensed-weights-ai-models-ignite-2026/",
-    "source": "ZDNet AI",
-    "date": "2026-11-18T12:56:53Z",
-    "snippet": "Microsoft is bridging the gap between proprietary and open-weight AI while targeting data-conscious businesses.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-11-17-at-2.46.59-PM.png"
   },
   {
     "title": "This smell startup says its AI nose is as good as a human’s",

@@ -2259,7 +2259,7 @@
     "daysLeft": -24,
     "formattedDate": "Nov 02 – 05, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CoRL%202026%20%28Conference%20on%20Robot%20Learning%29&dates=20261102/20261105&details=Focused%20exclusively%20on%20the%20intersection%20of%20robotics%20and%20machine%20learning%2C%20highlighting%20policy%20learning%2C%20world%20models%2C%20and%20foundation%20models%20for%20embodied%20agents.%0A%0AOfficial%20Website%3A%20https%3A//corl.org%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=COEX%20Convention%20%26%20Exhibition%20Center%2C%20Seoul%2C%20South%20Korea&sf=true&output=xml",
-    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcf4H2Djwb3rzVsBzp-xhm4Pkiq4lg5bzIEOYKtXXJB9qF2902JhFHi-_QYvHeYLsgly9MxB1YXV4zttQUn9eqcOhr-q77ZmRQkQ4zRNrULzyQ_YZaGE7mN3gpnSnaY0LlGLj1ThSoO2sn1_ULWlJrKjOC7C9NAvHm127bf5_Queoq4mVegFW8P__J8BoA=w1280"
+    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQc4Unh5qkF4fR1hwgMXAtSMa1qaW79SVrHtbb8Olv5L4x0MiFZxJrMu8ycBgl2PpPJtzAIx2pWoE2ODLyV52Ag8oMjmrTPU15cJ393RxQ-99Sd1V0c4dNL1XYyb3b1m3R-dUjIeyw1HZVw1_dEMkhx0scEXlD7JKJK2dMzUUpCniSSuahkFFtUYZHwLxB4=w1280"
   },
   {
     "id": "devcon-2026",
@@ -2285,7 +2285,7 @@
     "daysLeft": -23,
     "formattedDate": "Nov 03 – 06, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Devcon%202026&dates=20261103/20261106&details=The%20Ethereum%20Foundation%27s%20premier%20conference%20for%20developers%2C%20researchers%2C%20and%20community%20builders%20from%20all%20over%20the%20world%2C%20emphasizing%20decentralization%20and%20cryptographic%20proofs.%0A%0AOfficial%20Website%3A%20https%3A//devcon.org%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=Jio%20World%20Convention%20Centre%2C%20Mumbai%2C%20India&sf=true&output=xml",
-    "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1200&auto=format&fit=crop"
+    "image": "https://www.devcon.org/assets/images/new-og.jpg"
   },
   {
     "id": "openai-devday-2026",
