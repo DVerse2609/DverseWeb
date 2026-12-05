@@ -1,5 +1,21 @@
 [
   {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge AI",
+    "date": "2026-12-05T15:00:00Z",
+    "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
+  },
+  {
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "source": "Wired AI",
+    "date": "2026-12-05T13:00:00Z",
+    "snippet": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg"
+  },
+  {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "source": "TechCrunch AI",
@@ -288,14 +304,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
   },
   {
-    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-    "source": "The Verge AI",
-    "date": "2026-12-03T16:24:27Z",
-    "snippet": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
     "source": "TechCrunch AI",
@@ -478,14 +486,6 @@
     "date": "2026-12-01T21:19:30Z",
     "snippet": "YouTube Recap now includes music, videos, podcasts, Shorts, and more. We break down how to find yours.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Untitled-Design-22.jpg"
-  },
-  {
-    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "source": "Wired AI",
-    "date": "2026-12-01T20:42:45Z",
-    "snippet": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-    "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg"
   },
   {
     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
