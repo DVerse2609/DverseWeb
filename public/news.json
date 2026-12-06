@@ -1,5 +1,13 @@
 [
   {
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "source": "Wired AI",
+    "date": "2026-12-06T12:00:00Z",
+    "snippet": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg"
+  },
+  {
     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
     "source": "The Verge AI",
@@ -456,14 +464,6 @@
     "image": "https://media.wired.com/photos/6b103afb386974474b215cab/master/pass/120226-EU%20Deepfake%20Porn.jpg"
   },
   {
-    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-    "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-    "source": "Wired AI",
-    "date": "2026-12-02T11:00:00Z",
-    "snippet": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-    "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg"
-  },
-  {
     "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
     "url": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
     "source": "ZDNet AI",
@@ -656,14 +656,6 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600"
   },
   {
-    "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
-    "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
-    "source": "ZDNet AI",
-    "date": "2026-11-29T15:00:00Z",
-    "snippet": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1376358867.jpg"
-  },
-  {
     "title": "Backblaze explains why it's sharing customer information with advertisers",
     "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
     "source": "Ars Technica Tech",
@@ -798,5 +790,13 @@
     "date": "2026-11-06T20:56:41Z",
     "snippet": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2022/08/getty-blockchain-500x500.jpg"
+  },
+  {
+    "title": "Could potential AI clones of GTA VI force a quicker official port?",
+    "url": "https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/",
+    "source": "Ars Technica",
+    "date": "2026-11-06T16:19:12Z",
+    "snippet": "A former Rockstar tech director thinks the developer is facing new time pressures.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/gta6-500x500-1793980851.jpg"
   }
 ]
