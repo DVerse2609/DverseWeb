@@ -1,5 +1,133 @@
 [
   {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T23:21:34Z",
+    "snippet": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T21:23:35Z",
+    "snippet": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T20:00:00Z",
+    "snippet": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+  },
+  {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T18:28:21Z",
+    "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
+  },
+  {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "source": "The Verge AI",
+    "date": "2026-12-07T18:26:12Z",
+    "snippet": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward,",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "source": "Ars Technica",
+    "date": "2026-12-07T17:52:54Z",
+    "snippet": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-500x500-1796664327.jpg"
+  },
+  {
+    "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
+    "url": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
+    "source": "ZDNet AI",
+    "date": "2026-12-07T17:30:27Z",
+    "snippet": "An early look at Android Auto’s redesigned interface reveals a systemwide light mode and other big changes expected in 2027.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/29349_589b80.jpg"
+  },
+  {
+    "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+    "url": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+    "source": "ZDNet AI",
+    "date": "2026-12-07T17:23:45Z",
+    "snippet": "Poor AI implementation could prompt a ‘Gen Zexit’ from the workforce. The solution?",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2251578559.jpg"
+  },
+  {
+    "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
+    "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+    "source": "ZDNet AI",
+    "date": "2026-12-07T16:15:23Z",
+    "snippet": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242259685.jpg"
+  },
+  {
+    "title": "Ars Live: How to make sure AI benefits society",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "source": "Ars Technica",
+    "date": "2026-12-07T16:00:39Z",
+    "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T15:47:33Z",
+    "snippet": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T14:09:15Z",
+    "snippet": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T14:00:00Z",
+    "snippet": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T13:00:00Z",
+    "snippet": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
+  },
+  {
+    "title": "Welcome to the age of AI paranoia",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "source": "The Verge AI",
+    "date": "2026-12-07T12:30:00Z",
+    "snippet": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T11:21:08Z",
+    "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600"
+  },
+  {
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "source": "TechCrunch AI",
@@ -8,7 +136,7 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
   },
   {
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
     "source": "TechCrunch AI",
     "date": "2026-12-06T21:03:40Z",
@@ -36,7 +164,7 @@
     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "source": "TechCrunch AI",
     "date": "2026-12-06T16:32:36Z",
-    "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
     "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
   },
   {
@@ -152,14 +280,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800"
   },
   {
-    "title": "Ars Live: How to make sure AI benefits society",
-    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-    "source": "Ars Technica",
-    "date": "2026-12-04T19:48:39Z",
-    "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
-  },
-  {
     "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
     "url": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
     "source": "ZDNet AI",
@@ -248,46 +368,6 @@
     "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg"
   },
   {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T00:35:52Z",
-    "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T00:14:12Z",
-    "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
-  },
-  {
-    "title": "Silicon Valley, is this your king?",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-    "source": "The Verge AI",
-    "date": "2026-12-03T23:15:00Z",
-    "snippet": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0%2C10.708427060106%2C100%2C78.583145879787&w=1200"
-  },
-  {
-    "title": "Rumors of the encryption AI apocalypse keep coming",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "source": "The Verge AI",
-    "date": "2026-12-03T22:59:14Z",
-    "snippet": "The warnings have become dire. \"Do not ignore this.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
-  },
-  {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T22:22:38Z",
-    "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
-  },
-  {
     "title": "Jensen Huang’s Story Keeps Changing",
     "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
     "source": "Wired AI",
@@ -312,22 +392,6 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-03-at-4.01.40-PM.png"
   },
   {
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T19:59:55Z",
-    "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T19:52:11Z",
-    "snippet": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
-  },
-  {
     "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
     "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
     "source": "Ars Technica Tech",
@@ -342,22 +406,6 @@
     "date": "2026-12-03T17:46:26Z",
     "snippet": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GPTZERO-Linkedin.jpg"
-  },
-  {
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T17:36:34Z",
-    "snippet": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715"
-  },
-  {
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T16:40:08Z",
-    "snippet": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
   },
   {
     "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
@@ -608,52 +656,12 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600"
   },
   {
-    "title": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
-    "url": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/",
-    "source": "ZDNet AI",
-    "date": "2026-11-30T17:38:37Z",
-    "snippet": "Apple unveils new Red-branded AirPods, HomePod and AirTag.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Product-shots.png"
-  },
-  {
-    "title": "Google Search may become the world’s first mainstream AI agent in 2027",
-    "url": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
-    "source": "ZDNet AI",
-    "date": "2026-11-30T17:28:29Z",
-    "snippet": "Google has a radical new vision for Search and it’ll look nothing like you’re used to.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2293904159.jpg"
-  },
-  {
     "title": "Here’s what you need to know about AI’s potential threat to encryption",
     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
     "source": "MIT Technology Review",
     "date": "2026-11-30T16:40:30Z",
     "snippet": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600"
-  },
-  {
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "source": "MIT Technology Review",
-    "date": "2026-11-30T13:00:00Z",
-    "snippet": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600"
-  },
-  {
-    "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
-    "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
-    "source": "ZDNet AI",
-    "date": "2026-11-30T12:23:44Z",
-    "snippet": "‘Tell your AI companion to get its act together,’ Linus Torvalds snarled at an experienced maintainer. Here’s what happened.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-2-1.png"
-  },
-  {
-    "title": "AI learns from us. How can we learn from AI?",
-    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "source": "MIT Technology Review",
-    "date": "2026-11-30T10:00:00Z",
-    "snippet": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US.",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600"
   },
   {
     "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -790,13 +798,5 @@
     "date": "2026-11-06T20:56:41Z",
     "snippet": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2022/08/getty-blockchain-500x500.jpg"
-  },
-  {
-    "title": "Could potential AI clones of GTA VI force a quicker official port?",
-    "url": "https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/",
-    "source": "Ars Technica",
-    "date": "2026-11-06T16:19:12Z",
-    "snippet": "A former Rockstar tech director thinks the developer is facing new time pressures.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/gta6-500x500-1793980851.jpg"
   }
 ]
