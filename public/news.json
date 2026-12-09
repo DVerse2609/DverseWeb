@@ -1,5 +1,141 @@
 [
   {
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T23:54:44Z",
+    "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675"
+  },
+  {
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T23:06:51Z",
+    "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907"
+  },
+  {
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "source": "The Verge AI",
+    "date": "2026-12-08T21:31:00Z",
+    "snippet": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Ultramarine Linux just made a major desktop switch – and it’s better than ever",
+    "url": "https://www.zdnet.com/tech/ultramarine-linux-45-kde-plasma/",
+    "source": "ZDNet AI",
+    "date": "2026-12-08T21:14:26Z",
+    "snippet": "With KDE Plasma replacing Budgie, this Linux distro offers a faster, more flexible, and arguably more user-friendly take on Fedora.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/umhero.jpg"
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T20:32:13Z",
+    "snippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800"
+  },
+  {
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T20:08:46Z",
+    "snippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T19:45:07Z",
+    "snippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+  },
+  {
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "source": "Ars Technica",
+    "date": "2026-12-08T19:44:47Z",
+    "snippet": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-500x500.jpg"
+  },
+  {
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "source": "The Verge AI",
+    "date": "2026-12-08T19:40:46Z",
+    "snippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw,",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200"
+  },
+  {
+    "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
+    "source": "ZDNet AI",
+    "date": "2026-12-08T19:33:36Z",
+    "snippet": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1000045124.jpg"
+  },
+  {
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "source": "The Verge AI",
+    "date": "2026-12-08T18:21:20Z",
+    "snippet": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200"
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T18:04:02Z",
+    "snippet": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733"
+  },
+  {
+    "title": "Google just cut off support for Pixel 6 and Pixel 6 Pro – what to know if you own one",
+    "url": "https://www.zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro/",
+    "source": "ZDNet AI",
+    "date": "2026-12-08T18:03:55Z",
+    "snippet": "Google has ended support for the Pixel 6 and Pixel 6 Pro. Here’s what to know.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/6ba6c306-d808-45c2-936f-5662b42b1305.jpg"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T18:00:00Z",
+    "snippet": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675"
+  },
+  {
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "source": "The Verge AI",
+    "date": "2026-12-08T18:00:00Z",
+    "snippet": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+  },
+  {
+    "title": "Some businesses simply can’t stop a compromised agent, report finds",
+    "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+    "source": "ZDNet AI",
+    "date": "2026-12-08T17:55:26Z",
+    "snippet": "An AI agent can delete your database in seconds, but 78% of survey respondents need at least an hour to get one under control.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/purpleboxes-GettyImages-2252953366.jpg"
+  },
+  {
+    "title": "Safari is finally getting Adaptive Dark Mode in iOS 27.3 – how to try it",
+    "url": "https://www.zdnet.com/tech/safari-adaptive-dark-mode-ios-27-3/",
+    "source": "ZDNet AI",
+    "date": "2026-12-08T17:32:13Z",
+    "snippet": "Apple is finally solving a longstanding Dark Mode pain point. Here’s how to try it, and what it means for your website.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-Three-cool-new-AI-features-that-iOS-27-brings-to-Safari-and-how-I-use-them.jpg"
+  },
+  {
     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
     "source": "TechCrunch AI",
@@ -8,7 +144,7 @@
     "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801"
   },
   {
-    "title": "Google’s new image model Nano Banana 3 brings nondestructive editing chops with support for layers",
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
     "source": "TechCrunch AI",
     "date": "2026-12-08T17:00:00Z",
@@ -56,20 +192,20 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/D1DDF75F-DBBB-4A30-A948-033726F898DF_1_201_a.jpeg"
   },
   {
-    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T16:00:00Z",
-    "snippet": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
-  },
-  {
     "title": "Nori launches an AI agent to help families manage their everyday lives",
     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
     "source": "TechCrunch AI",
     "date": "2026-12-08T16:00:00Z",
     "snippet": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
+  },
+  {
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T16:00:00Z",
+    "snippet": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
   },
   {
     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
@@ -88,11 +224,11 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
   },
   {
-    "title": "Roblox brings its AI game creation tool Build to the US",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
     "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
     "source": "TechCrunch AI",
     "date": "2026-12-08T15:41:08Z",
-    "snippet": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "snippet": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800"
   },
   {
@@ -112,7 +248,7 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
   },
   {
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
     "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
     "source": "TechCrunch AI",
     "date": "2026-12-08T14:00:00Z",
@@ -240,30 +376,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
   },
   {
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-07T14:09:15Z",
-    "snippet": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
-  },
-  {
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-07T14:00:00Z",
-    "snippet": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
-  },
-  {
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-07T13:00:00Z",
-    "snippet": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
-  },
-  {
     "title": "Welcome to the age of AI paranoia",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
     "source": "The Verge AI",
@@ -280,76 +392,12 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600"
   },
   {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T21:42:49Z",
-    "snippet": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
-  },
-  {
-    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T21:03:40Z",
-    "snippet": "This was probably inevitable.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T20:29:22Z",
-    "snippet": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "source": "The Verge AI",
-    "date": "2026-12-06T19:11:59Z",
-    "snippet": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
-  },
-  {
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-06T16:32:36Z",
-    "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
-  },
-  {
-    "title": "YouTube is demonetizing AI music",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "source": "The Verge AI",
-    "date": "2026-12-06T16:21:15Z",
-    "snippet": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
     "source": "Wired AI",
     "date": "2026-12-06T12:00:00Z",
     "snippet": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
     "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg"
-  },
-  {
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "source": "The Verge AI",
-    "date": "2026-12-05T22:46:47Z",
-    "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200"
-  },
-  {
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "source": "The Verge AI",
-    "date": "2026-12-05T19:49:32Z",
-    "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
   },
   {
     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
@@ -552,52 +600,12 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Proton.jpg"
   },
   {
-    "title": "Pop!_OS just became my favorite OS, hands down – here’s why",
-    "url": "https://www.zdnet.com/tech/pop_os-26-04-release-favorite-os/",
-    "source": "ZDNet AI",
-    "date": "2026-12-02T01:00:00Z",
-    "snippet": "Every Linux fan (and computer user) should give this a try to see how an operating system should be.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/pop2604hero.jpg"
-  },
-  {
-    "title": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
-    "url": "https://www.zdnet.com/tech/youtube-recap-2026/",
-    "source": "ZDNet AI",
-    "date": "2026-12-01T21:19:30Z",
-    "snippet": "YouTube Recap now includes music, videos, podcasts, Shorts, and more. We break down how to find yours.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Untitled-Design-22.jpg"
-  },
-  {
     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
     "source": "Ars Technica",
     "date": "2026-12-01T19:17:08Z",
     "snippet": "New algorithm is wildly impractical. Here's why it matters anyway.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg"
-  },
-  {
-    "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
-    "url": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
-    "source": "ZDNet AI",
-    "date": "2026-12-01T18:41:56Z",
-    "snippet": "These two watches displaced Garmin in this year’s report.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Coros-Vertix48.jpg"
-  },
-  {
-    "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
-    "url": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
-    "source": "ZDNet AI",
-    "date": "2026-12-01T17:00:00Z",
-    "snippet": "Open-weight AI that advances science may land better in a rough PR environment for Big Tech.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1405769154.jpg"
-  },
-  {
-    "title": "Why I ditched my cloud-based password manager for a local app: 4 reasons",
-    "url": "https://www.zdnet.com/tech/why-i-ditched-my-cloud-based-password-manager-for-a-local-app-4-reasons/",
-    "source": "ZDNet AI",
-    "date": "2026-12-01T16:08:45Z",
-    "snippet": "For years, I used cloud-based password managers like Bitwarden, 1Password, and LastPass. With my new LAN-based option, I feel more secure and in control.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/localpm.jpg"
   },
   {
     "title": "Building the next cognitive network",
@@ -790,13 +798,5 @@
     "date": "2026-11-09T15:39:21Z",
     "snippet": "\"Grok analyzing the same video is 99.9 percent perfect.\"",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Flight_15_Website_Desktop_1_7111645b6d-500x500.png"
-  },
-  {
-    "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-    "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-    "source": "Ars Technica Tech",
-    "date": "2026-11-06T20:56:41Z",
-    "snippet": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2022/08/getty-blockchain-500x500.jpg"
   }
 ]
