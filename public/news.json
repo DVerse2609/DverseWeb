@@ -1,5 +1,117 @@
 [
   {
+    "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+    "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+    "source": "ZDNet AI",
+    "date": "2026-12-10T11:00:00Z",
+    "snippet": "Proton has entered the coding agent race, but some may still have security doubts.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lumo-code.png"
+  },
+  {
+    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "source": "Wired AI",
+    "date": "2026-12-10T08:00:00Z",
+    "snippet": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+    "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg"
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T02:00:00Z",
+    "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675"
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T00:38:14Z",
+    "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+  },
+  {
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "source": "The Verge AI",
+    "date": "2026-12-09T23:19:04Z",
+    "snippet": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+  },
+  {
+    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "source": "Wired AI",
+    "date": "2026-12-09T22:45:59Z",
+    "snippet": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+    "image": "https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/master/pass/NVIDIA-10Q-Business-2307458941.jpg"
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T22:26:39Z",
+    "snippet": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200"
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T22:19:32Z",
+    "snippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676"
+  },
+  {
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T21:48:56Z",
+    "snippet": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+  },
+  {
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T21:17:22Z",
+    "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
+  },
+  {
+    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "source": "Wired AI",
+    "date": "2026-12-09T21:00:00Z",
+    "snippet": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "image": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/master/pass/120826-OpenAI%20Water%20Usage.jpg"
+  },
+  {
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T20:53:13Z",
+    "snippet": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
+  },
+  {
+    "title": "AI’s Jevons paradox may be losing steam",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T20:04:30Z",
+    "snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816"
+  },
+  {
+    "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+    "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+    "source": "ZDNet AI",
+    "date": "2026-12-09T19:58:53Z",
+    "snippet": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2264430514.jpg"
+  },
+  {
     "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
     "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
     "source": "Wired AI",
@@ -152,7 +264,7 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR2026_Plaid_Cov1200socials.png?resize=1200,600"
   },
   {
-    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
     "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
     "source": "TechCrunch AI",
     "date": "2026-12-09T14:00:00Z",
@@ -192,11 +304,11 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
-    "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+    "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
     "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
     "source": "Wired AI",
     "date": "2026-12-09T11:45:00Z",
-    "snippet": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+    "snippet": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
     "image": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg"
   },
   {
@@ -248,22 +360,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800"
   },
   {
-    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T20:08:46Z",
-    "snippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
-  },
-  {
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T19:45:07Z",
-    "snippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
-  },
-  {
     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
     "source": "Ars Technica",
@@ -296,28 +392,12 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200"
   },
   {
-    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T18:04:02Z",
-    "snippet": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733"
-  },
-  {
     "title": "Google just cut off support for Pixel 6 and Pixel 6 Pro – what to know if you own one",
     "url": "https://www.zdnet.com/tech/google-ends-support-pixel-6-pixel-6-pro/",
     "source": "ZDNet AI",
     "date": "2026-12-08T18:03:55Z",
     "snippet": "Google has ended support for the Pixel 6 and Pixel 6 Pro. Here’s what to know.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/6ba6c306-d808-45c2-936f-5662b42b1305.jpg"
-  },
-  {
-    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T18:00:00Z",
-    "snippet": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675"
   },
   {
     "title": "Canva’s new AI agent can design across its entire platform",
@@ -342,22 +422,6 @@
     "date": "2026-12-08T17:32:13Z",
     "snippet": "Apple is finally solving a longstanding Dark Mode pain point. Here’s how to try it, and what it means for your website.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-Three-cool-new-AI-features-that-iOS-27-brings-to-Safari-and-how-I-use-them.jpg"
-  },
-  {
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T17:00:38Z",
-    "snippet": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-    "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801"
-  },
-  {
-    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T17:00:00Z",
-    "snippet": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
   },
   {
     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
@@ -398,30 +462,6 @@
     "date": "2026-12-08T16:49:34Z",
     "snippet": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/D1DDF75F-DBBB-4A30-A948-033726F898DF_1_201_a.jpeg"
-  },
-  {
-    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T16:00:00Z",
-    "snippet": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
-  },
-  {
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T16:00:00Z",
-    "snippet": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
-  },
-  {
-    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-    "source": "The Verge AI",
-    "date": "2026-12-08T16:00:00Z",
-    "snippet": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
   },
   {
     "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
@@ -544,52 +584,12 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-500x500.jpeg"
   },
   {
-    "title": "This new iPhone Photos feature will fix your biggest problem with Favorites",
-    "url": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/",
-    "source": "ZDNet AI",
-    "date": "2026-12-04T16:59:31Z",
-    "snippet": "Need a more effective way to organize your thousands of photos and videos? Try this new iOS 27 feature.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/6ecb3064-f72e-48bb-924e-fbb230fa5401.jpg"
-  },
-  {
-    "title": "AI Kids Toys Are Close to Extinction This Christmas",
-    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-    "source": "Wired AI",
-    "date": "2026-12-04T11:00:00Z",
-    "snippet": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-    "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg"
-  },
-  {
-    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-    "source": "Wired AI",
-    "date": "2026-12-04T10:30:00Z",
-    "snippet": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-    "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg"
-  },
-  {
-    "title": "Jensen Huang’s Story Keeps Changing",
-    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-    "source": "Wired AI",
-    "date": "2026-12-03T22:13:08Z",
-    "snippet": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-    "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg"
-  },
-  {
     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
     "source": "Ars Technica",
     "date": "2026-12-03T21:38:30Z",
     "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-500x500.webp"
-  },
-  {
-    "title": "The GTA VI infinite money glitch is real – but likely not for long",
-    "url": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/",
-    "source": "ZDNet AI",
-    "date": "2026-12-03T21:02:21Z",
-    "snippet": "Players have already found several exploits and glitches since launch, but this one is the most profitable. Here’s how it works.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-03-at-4.01.40-PM.png"
   },
   {
     "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
