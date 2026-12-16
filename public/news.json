@@ -1,5 +1,157 @@
 [
   {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "source": "The Verge AI",
+    "date": "2026-12-16T16:33:19Z",
+    "snippet": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+    "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T16:04:42Z",
+    "snippet": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png"
+  },
+  {
+    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T15:54:58Z",
+    "snippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
+  },
+  {
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "source": "The Verge AI",
+    "date": "2026-12-16T15:45:27Z",
+    "snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200"
+  },
+  {
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T15:34:04Z",
+    "snippet": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024"
+  },
+  {
+    "title": "Starlink wins in small countries – but struggles elsewhere, Cloudflare finds",
+    "url": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T14:01:55Z",
+    "snippet": "Starlink is filling internet gaps – but it’s not a replacement for many countries.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2307420510.jpg"
+  },
+  {
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T14:00:00Z",
+    "snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T14:00:00Z",
+    "snippet": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600"
+  },
+  {
+    "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+    "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T14:00:00Z",
+    "snippet": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg"
+  },
+  {
+    "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+    "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T14:00:00Z",
+    "snippet": "Are you talking to ChatGPT about your personal life?",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg"
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T13:30:00Z",
+    "snippet": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600"
+  },
+  {
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "source": "The Verge AI",
+    "date": "2026-12-16T13:13:06Z",
+    "snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "source": "The Verge AI",
+    "date": "2026-12-16T13:00:00Z",
+    "snippet": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T13:00:00Z",
+    "snippet": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600"
+  },
+  {
+    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "source": "Ars Technica",
+    "date": "2026-12-16T12:15:53Z",
+    "snippet": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-500x500-1797375604.jpg"
+  },
+  {
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "source": "The Verge AI",
+    "date": "2026-12-16T12:00:00Z",
+    "snippet": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+    "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+    "source": "Wired AI",
+    "date": "2026-12-16T11:45:00Z",
+    "snippet": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+    "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg"
+  },
+  {
+    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "source": "Wired AI",
+    "date": "2026-12-16T11:00:00Z",
+    "snippet": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+    "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg"
+  },
+  {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T03:42:00Z",
+    "snippet": "Muse app will be available only on iOS in India at launch",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+  },
+  {
     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "source": "TechCrunch AI",
@@ -8,7 +160,7 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
   },
   {
-    "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
     "source": "TechCrunch AI",
     "date": "2026-12-15T23:35:00Z",
@@ -52,7 +204,7 @@
     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "source": "TechCrunch AI",
     "date": "2026-12-15T20:49:47Z",
-    "snippet": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "snippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
     "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889"
   },
   {
@@ -112,36 +264,12 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg"
   },
   {
-    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-    "source": "The Verge AI",
-    "date": "2026-12-15T16:46:04Z",
-    "snippet": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
-    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "source": "The Verge AI",
-    "date": "2026-12-15T16:30:00Z",
-    "snippet": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200"
-  },
-  {
     "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
     "url": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
     "source": "ZDNet AI",
     "date": "2026-12-15T16:09:14Z",
     "snippet": "Your next phone may contain refurbished memory, and you’ll never know.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg"
-  },
-  {
-    "title": "Public’s new trading platform is built around AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-    "source": "The Verge AI",
-    "date": "2026-12-15T16:03:16Z",
-    "snippet": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0%2C3.4815841800901%2C100%2C93.03683163982&w=1200"
   },
   {
     "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -190,22 +318,6 @@
     "date": "2026-12-15T12:00:00Z",
     "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800"
-  },
-  {
-    "title": "In 2026, AI entertainment was still too sloppy for its own good",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-    "source": "The Verge AI",
-    "date": "2026-12-15T12:00:00Z",
-    "snippet": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
-    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-    "source": "The Verge AI",
-    "date": "2026-12-15T11:30:59Z",
-    "snippet": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658"
   },
   {
     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
@@ -336,14 +448,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
   },
   {
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T17:00:00Z",
-    "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
-  },
-  {
     "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
     "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
     "source": "ZDNet AI",
@@ -398,30 +502,6 @@
     "date": "2026-12-14T10:00:00Z",
     "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
-  },
-  {
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-13T21:51:05Z",
-    "snippet": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
-  },
-  {
-    "title": "Claude users’ biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-13T19:33:17Z",
-    "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
-  },
-  {
-    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-13T16:00:00Z",
-    "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
   },
   {
     "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
@@ -512,22 +592,6 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/885b9198-1b3f-44ee-9802-a22e537a76ae.jpg"
   },
   {
-    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-    "source": "Wired AI",
-    "date": "2026-12-11T00:00:13Z",
-    "snippet": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-    "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
-  },
-  {
-    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-    "source": "Wired AI",
-    "date": "2026-12-10T23:21:20Z",
-    "snippet": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-    "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg"
-  },
-  {
     "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
     "source": "Ars Technica Tech",
@@ -550,38 +614,6 @@
     "date": "2026-12-10T19:48:22Z",
     "snippet": "Panos Panay hints at smart glasses and various form factors.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-500x500.jpg"
-  },
-  {
-    "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
-    "url": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
-    "source": "ZDNet AI",
-    "date": "2026-12-10T18:33:19Z",
-    "snippet": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/bb9f3f15-345d-4914-af98-6d37d63c0736.jpg"
-  },
-  {
-    "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-    "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
-    "source": "ZDNet AI",
-    "date": "2026-12-10T18:13:30Z",
-    "snippet": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/drwaiting-GettyImages-2295366323.jpg"
-  },
-  {
-    "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
-    "url": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
-    "source": "ZDNet AI",
-    "date": "2026-12-10T18:10:47Z",
-    "snippet": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aishoppingGettyImages-2151984085.jpg"
-  },
-  {
-    "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
-    "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
-    "source": "ZDNet AI",
-    "date": "2026-12-10T11:00:00Z",
-    "snippet": "Proton has entered the coding agent race, but some may still have security doubts.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lumo-code.png"
   },
   {
     "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -632,28 +664,12 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
   },
   {
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-07T18:28:21Z",
-    "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
-  },
-  {
     "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
     "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
     "source": "Ars Technica",
     "date": "2026-12-07T17:52:54Z",
     "snippet": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-500x500-1796664327.jpg"
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-07T11:21:08Z",
-    "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600"
   },
   {
     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -686,14 +702,6 @@
     "date": "2026-12-03T19:28:02Z",
     "snippet": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-500x500-1753386908.jpg"
-  },
-  {
-    "title": "Rethinking governance for AI at scale",
-    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-03T14:00:00Z",
-    "snippet": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage.",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600"
   },
   {
     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -790,13 +798,5 @@
     "date": "2026-11-19T11:13:01Z",
     "snippet": "When everything goes down, don’t assume it’s a cyberattack.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2201630098-500x500.jpg"
-  },
-  {
-    "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-    "url": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-    "source": "Ars Technica",
-    "date": "2026-11-18T00:27:29Z",
-    "snippet": "Word, Excel, and PowerPoint now live inside Copilot; always-on agents are next.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/MS_Ignite_Perception-500x454.png"
   }
 ]

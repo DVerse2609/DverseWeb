@@ -2259,7 +2259,7 @@
     "daysLeft": -41,
     "formattedDate": "Nov 02 – 05, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CoRL%202026%20%28Conference%20on%20Robot%20Learning%29&dates=20261102/20261105&details=Focused%20exclusively%20on%20the%20intersection%20of%20robotics%20and%20machine%20learning%2C%20highlighting%20policy%20learning%2C%20world%20models%2C%20and%20foundation%20models%20for%20embodied%20agents.%0A%0AOfficial%20Website%3A%20https%3A//corl.org%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=COEX%20Convention%20%26%20Exhibition%20Center%2C%20Seoul%2C%20South%20Korea&sf=true&output=xml",
-    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfyU9fe0EcmlS7i8tB2DOIFzIHIutBeZx08UeceP0iNjh38Ik4FybLJKntJFJCKgL9Be-tM-j-GcEBTZCd3uavgp-sQwf7Q0CJJMnFBd4TZLVOSy12MvbNCLRMycUbyiQA01l7j3fEpqnc9C_FfKoGQK0wy0EHYYMkPsist8BDD-h05Ccpkpzw9wYZnbEg=w1280"
+    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeqBUZuFeapOW-y6LjY5HnCON5lygeou_sEARYyByv6eOT-04hzHcFy-fbyeCOxsLa0NyTELeRj-u_qFsPwmfruQ4E-3qHIz4GNlI6rA6FneZ_w-5jQtbGYlDcg82gzd2qfap6GTNV-qZsE-zi1ESy5WmTCNuoiopExV6xUiSetVHnNOyzktllD1jlpMzY=w1280"
   },
   {
     "id": "devcon-2026",
@@ -2285,7 +2285,7 @@
     "daysLeft": -40,
     "formattedDate": "Nov 03 – 06, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Devcon%202026&dates=20261103/20261106&details=The%20Ethereum%20Foundation%27s%20premier%20conference%20for%20developers%2C%20researchers%2C%20and%20community%20builders%20from%20all%20over%20the%20world%2C%20emphasizing%20decentralization%20and%20cryptographic%20proofs.%0A%0AOfficial%20Website%3A%20https%3A//devcon.org%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=Jio%20World%20Convention%20Centre%2C%20Mumbai%2C%20India&sf=true&output=xml",
-    "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1200&auto=format&fit=crop"
+    "image": "https://devcon.org/lisbon/og.png"
   },
   {
     "id": "openai-devday-2026",
@@ -2389,7 +2389,7 @@
     "daysLeft": -25,
     "formattedDate": "Nov 15 – 21, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Devconnect%202026&dates=20261115/20261121&details=A%20week-long%20series%20of%20independent%2C%20collaborative%20Ethereum%20workshops%20and%20deep%20dives%20focusing%20on%20specific%20research%20topics%20like%20MEV%2C%20staking%2C%20and%20data%20availability.%0A%0AOfficial%20Website%3A%20https%3A//devconnect.org%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=Beurs%20van%20Berlage%2C%20Amsterdam%2C%20Netherlands&sf=true&output=xml",
-    "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1200&auto=format&fit=crop"
+    "image": "https://devconnect.org/og-argentina.png?reset=1"
   },
   {
     "id": "supercomputing-sc26",
