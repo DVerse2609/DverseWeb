@@ -1,5 +1,117 @@
 [
   {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T22:01:11Z",
+    "snippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+  },
+  {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:48:54Z",
+    "snippet": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+  },
+  {
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "source": "Wired AI",
+    "date": "2026-12-16T20:45:00Z",
+    "snippet": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+    "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:40:00Z",
+    "snippet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+  },
+  {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:38:07Z",
+    "snippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
+  },
+  {
+    "title": "Strava’s new chatbot will discuss your fitness data with you",
+    "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T19:47:11Z",
+    "snippet": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg"
+  },
+  {
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T19:13:34Z",
+    "snippet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+  },
+  {
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "source": "The Verge AI",
+    "date": "2026-12-16T18:30:00Z",
+    "snippet": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "source": "The Verge AI",
+    "date": "2026-12-16T18:20:59Z",
+    "snippet": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+  },
+  {
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T18:00:00Z",
+    "snippet": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
+  },
+  {
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "source": "Ars Technica",
+    "date": "2026-12-16T17:49:10Z",
+    "snippet": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg"
+  },
+  {
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T17:39:53Z",
+    "snippet": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+  },
+  {
+    "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+    "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T17:27:15Z",
+    "snippet": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
+  },
+  {
+    "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+    "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+    "source": "ZDNet AI",
+    "date": "2026-12-16T16:57:43Z",
+    "snippet": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg"
+  },
+  {
     "title": "OpenAI thinks AI agents need to get simpler",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
     "source": "The Verge AI",
@@ -16,7 +128,7 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png"
   },
   {
-    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
     "source": "TechCrunch AI",
     "date": "2026-12-16T15:54:58Z",
@@ -132,7 +244,7 @@
     "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
     "source": "Wired AI",
     "date": "2026-12-16T11:45:00Z",
-    "snippet": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+    "snippet": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
     "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg"
   },
   {
@@ -148,7 +260,7 @@
     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "source": "TechCrunch AI",
     "date": "2026-12-16T03:42:00Z",
-    "snippet": "Muse app will be available only on iOS in India at launch",
+    "snippet": "The Muse app will be available only on iOS in India at launch.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
   },
   {
@@ -232,28 +344,12 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
-    "title": "Muse AI now has a Windows app",
-    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "source": "The Verge AI",
-    "date": "2026-12-15T18:46:25Z",
-    "snippet": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
-  },
-  {
     "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
     "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
     "source": "ZDNet AI",
     "date": "2026-12-15T18:30:20Z",
     "snippet": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg"
-  },
-  {
-    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "source": "The Verge AI",
-    "date": "2026-12-15T18:12:17Z",
-    "snippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200"
   },
   {
     "title": "Verizon just added iPhone Handoff support – here’s how to use it",
@@ -304,22 +400,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800"
   },
   {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:24:20Z",
-    "snippet": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024"
-  },
-  {
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:00:00Z",
-    "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800"
-  },
-  {
     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
     "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
     "source": "Wired AI",
@@ -336,14 +416,6 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
   },
   {
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T00:46:47Z",
-    "snippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
-  },
-  {
     "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
     "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
     "source": "ZDNet AI",
@@ -358,30 +430,6 @@
     "date": "2026-12-14T21:38:06Z",
     "snippet": "The NemesIIS fallout is still very much in play.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-500x500.jpg"
-  },
-  {
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T20:41:52Z",
-    "snippet": "Perplexity's pivot to enterprise AI is working.",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
-  },
-  {
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T19:38:11Z",
-    "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024"
-  },
-  {
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T19:32:28Z",
-    "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800"
   },
   {
     "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
@@ -438,14 +486,6 @@
     "date": "2026-12-14T17:01:57Z",
     "snippet": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
     "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg"
-  },
-  {
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-14T17:00:00Z",
-    "snippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
   },
   {
     "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
@@ -520,14 +560,6 @@
     "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg"
   },
   {
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-    "source": "Wired AI",
-    "date": "2026-12-12T10:30:00Z",
-    "snippet": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-    "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg"
-  },
-  {
     "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
     "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
     "source": "ZDNet AI",
@@ -576,36 +608,12 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg"
   },
   {
-    "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
-    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
-    "source": "ZDNet AI",
-    "date": "2026-12-11T16:27:12Z",
-    "snippet": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg"
-  },
-  {
-    "title": "3 lightweight Linux desktops for beginners with older PCs – plus a bonus pick",
-    "url": "https://www.zdnet.com/tech/lightweight-linux-desktops-beginners-older-pcs/",
-    "source": "ZDNet AI",
-    "date": "2026-12-11T11:00:00Z",
-    "snippet": "My top choice runs almost exactly like Windows.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/885b9198-1b3f-44ee-9802-a22e537a76ae.jpg"
-  },
-  {
     "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
     "source": "Ars Technica Tech",
     "date": "2026-12-10T21:02:53Z",
     "snippet": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1-500x500.jpg"
-  },
-  {
-    "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
-    "url": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
-    "source": "ZDNet AI",
-    "date": "2026-12-10T20:40:23Z",
-    "snippet": "Google’s 2026 Year in Search details the most-searched sports, movies, games, and more.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc00212_f1b43d.jpg"
   },
   {
     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
@@ -790,13 +798,5 @@
     "date": "2026-11-19T20:29:46Z",
     "snippet": "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/05/getty-digital-gavel-500x500-1753478304.jpg"
-  },
-  {
-    "title": "How to tell a cyberattack from a plain old outage",
-    "url": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
-    "source": "Ars Technica Tech",
-    "date": "2026-11-19T11:13:01Z",
-    "snippet": "When everything goes down, don’t assume it’s a cyberattack.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2201630098-500x500.jpg"
   }
 ]
