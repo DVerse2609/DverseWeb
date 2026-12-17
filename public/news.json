@@ -1,5 +1,45 @@
 [
   {
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "source": "Ars Technica",
+    "date": "2026-12-17T12:00:05Z",
+    "snippet": "Experts explain why open models don’t work quite like open source software.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-500x500.jpg"
+  },
+  {
+    "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+    "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+    "source": "Wired AI",
+    "date": "2026-12-17T11:45:00Z",
+    "snippet": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+    "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
+  },
+  {
+    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "source": "Wired AI",
+    "date": "2026-12-17T10:00:00Z",
+    "snippet": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg"
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-17T09:40:09Z",
+    "snippet": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
+  },
+  {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T04:53:24Z",
+    "snippet": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024"
+  },
+  {
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
     "source": "TechCrunch AI",
@@ -384,14 +424,6 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg"
   },
   {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T15:11:14Z",
-    "snippet": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
-  },
-  {
     "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
     "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
     "source": "Ars Technica",
@@ -544,22 +576,6 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
   },
   {
-    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "source": "Wired AI",
-    "date": "2026-12-13T11:30:00Z",
-    "snippet": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-    "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4"
-  },
-  {
-    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "source": "Wired AI",
-    "date": "2026-12-12T13:00:00Z",
-    "snippet": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg"
-  },
-  {
     "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
     "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
     "source": "ZDNet AI",
@@ -654,14 +670,6 @@
     "date": "2026-12-08T19:44:47Z",
     "snippet": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-500x500.jpg"
-  },
-  {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-08T17:00:00Z",
-    "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600"
   },
   {
     "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
@@ -790,13 +798,5 @@
     "date": "2026-11-20T20:59:08Z",
     "snippet": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ai-privacy-leakage-500x500.jpg"
-  },
-  {
-    "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
-    "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
-    "source": "Ars Technica Tech",
-    "date": "2026-11-19T20:29:46Z",
-    "snippet": "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/05/getty-digital-gavel-500x500-1753478304.jpg"
   }
 ]
