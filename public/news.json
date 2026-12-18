@@ -1,5 +1,45 @@
 [
   {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T20:48:26Z",
+    "snippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+  },
+  {
+    "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+    "url": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
+    "source": "ZDNet AI",
+    "date": "2026-12-18T19:29:17Z",
+    "snippet": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg"
+  },
+  {
+    "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+    "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+    "source": "ZDNet AI",
+    "date": "2026-12-18T17:52:09Z",
+    "snippet": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg"
+  },
+  {
+    "title": "I gave my iPhone a classic iPod makeover – try it for free",
+    "url": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
+    "source": "ZDNet AI",
+    "date": "2026-12-18T17:50:48Z",
+    "snippet": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg"
+  },
+  {
+    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "source": "Ars Technica Tech",
+    "date": "2026-12-18T17:23:52Z",
+    "snippet": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg"
+  },
+  {
     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
     "source": "Ars Technica",
@@ -12,7 +52,7 @@
     "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
     "source": "ZDNet AI",
     "date": "2026-12-18T16:54:16Z",
-    "snippet": "Here’s how to access it, and why it could spell trouble for Siri AI.",
+    "snippet": "Here’s how to access them, and why they could spell trouble for Siri AI.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png"
   },
   {
@@ -100,7 +140,7 @@
     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
     "source": "TechCrunch AI",
     "date": "2026-12-17T22:16:36Z",
-    "snippet": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "snippet": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
   },
   {
@@ -140,7 +180,7 @@
     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
     "source": "TechCrunch AI",
     "date": "2026-12-17T20:52:29Z",
-    "snippet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "snippet": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
   },
   {
@@ -148,15 +188,15 @@
     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
     "source": "TechCrunch AI",
     "date": "2026-12-17T19:55:41Z",
-    "snippet": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "snippet": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
   },
   {
-    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
     "source": "TechCrunch AI",
     "date": "2026-12-17T19:30:32Z",
-    "snippet": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
+    "snippet": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
   },
   {
@@ -184,7 +224,7 @@
     "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
   },
   {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "source": "TechCrunch AI",
     "date": "2026-12-17T18:29:37Z",
@@ -392,14 +432,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
   },
   {
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T22:01:11Z",
-    "snippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
-  },
-  {
     "title": "Strava’s new chatbot will discuss your fitness data with you",
     "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
     "source": "ZDNet AI",
@@ -592,22 +624,6 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/f12f0ef6-446d-41ac-b649-ac3ebb91955b.jpg"
   },
   {
-    "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-    "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-    "source": "ZDNet AI",
-    "date": "2026-12-14T18:56:49Z",
-    "snippet": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product launches.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09798.jpg"
-  },
-  {
-    "title": "Apple just launched a revamped Health app – here’s what’s new",
-    "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
-    "source": "ZDNet AI",
-    "date": "2026-12-14T18:40:41Z",
-    "snippet": "Historically a rather bare-bones app, Health now has more actionable insights.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg"
-  },
-  {
     "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
     "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
     "source": "ZDNet AI",
@@ -622,14 +638,6 @@
     "date": "2026-12-14T18:07:49Z",
     "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey.",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600"
-  },
-  {
-    "title": "Linus Torvalds’ advice for US devs: ‘Ignore that LLM noise’ until at least 2027",
-    "url": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
-    "source": "ZDNet AI",
-    "date": "2026-12-14T18:03:24Z",
-    "snippet": "Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg"
   },
   {
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -790,13 +798,5 @@
     "date": "2026-11-25T18:38:29Z",
     "snippet": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-500x500.jpg"
-  },
-  {
-    "title": "Etsy clarifies AI terms after seller backlash",
-    "url": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-    "source": "Ars Technica",
-    "date": "2026-11-25T17:12:57Z",
-    "snippet": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2289651678-500x500.jpg"
   }
 ]
