@@ -751,7 +751,7 @@
     "daysLeft": -213,
     "formattedDate": "May 19 – 21, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Microsoft%20Build%202026&dates=20260519/20260521&details=Microsoft%27s%20annual%20conference%20for%20developers%20and%20engineers%2C%20showcasing%20Azure%20AI%2C%20Copilot%20Studio%20expansions%2C%20open-source%20model%20fine-tuning%2C%20and%20Windows%20on%20ARM.%0A%0AOfficial%20Website%3A%20https%3A//build.microsoft.com%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=Seattle%20Convention%20Center%2C%20Seattle%2C%20WA%2C%20USA&sf=true&output=xml",
-    "image": "https://eventtools.event.microsoft.com/cdn/Build2027/Phase0_Save_the_date/Open_Graph/Build_FY27_OpenGraph_EventName-Date-V2_1200x630.jpg"
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop"
   },
   {
     "id": "deai-global-summit-2026",
@@ -2259,7 +2259,7 @@
     "daysLeft": -45,
     "formattedDate": "Nov 02 – 05, 2026",
     "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=CoRL%202026%20%28Conference%20on%20Robot%20Learning%29&dates=20261102/20261105&details=Focused%20exclusively%20on%20the%20intersection%20of%20robotics%20and%20machine%20learning%2C%20highlighting%20policy%20learning%2C%20world%20models%2C%20and%20foundation%20models%20for%20embodied%20agents.%0A%0AOfficial%20Website%3A%20https%3A//corl.org%0ACurated%20by%20dataverse.ai%20%28%24DVERSE%29&location=COEX%20Convention%20%26%20Exhibition%20Center%2C%20Seoul%2C%20South%20Korea&sf=true&output=xml",
-    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeBhOKKiJKHNlnnC1yWtrdzaWElfc22uwvTeA46rWk1RW9jwzlgREsmB2k6oqSosE4biDGYUinLqLz9DU2NbByHRULH0hzWrAWARvxA273pwu-VnKMfi2CpwcvT3FWVYRDkD4B3gHsUsGj9Gt7LzVKD2ylBYv1OaBIAKasXRialV0PA28eJjg3CyrBJ6u8=w1280"
+    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdEmWNm9rwn37nT4thCqC7ZFiJfNEpBzmfAhdCtlZywZg6Rzr-jyxIhu2K1wdpYz2PgEefVvM2DOW4I3WaOhz_JW7WC6uOne8yAtaaQyzOo-np-oAjQrnYLHqXLblL0bJxb47MvDyZQtD3Ib4EKIuIC7-BeB3yo9qT7FkWZSq5POfi826EXiqFO-cbjW4U=w1280"
   },
   {
     "id": "devcon-2026",
