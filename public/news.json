@@ -1,5 +1,29 @@
 [
   {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T16:10:00Z",
+    "snippet": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+  },
+  {
+    "title": "Amazon just dropped Google’s Fitbit Air to its lowest price yet – and we recommend it",
+    "url": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal/",
+    "source": "ZDNet AI",
+    "date": "2026-12-20T14:41:34Z",
+    "snippet": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg"
+  },
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "date": "2026-12-20T11:59:15Z",
+    "snippet": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
     "source": "Wired AI",
@@ -352,14 +376,6 @@
     "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg"
   },
   {
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "source": "The Verge AI",
-    "date": "2026-12-17T18:12:25Z",
-    "snippet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
-  },
-  {
     "title": "Lovable now lets you vibe-code native iOS and Android apps",
     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
     "source": "TechCrunch AI",
@@ -430,14 +446,6 @@
     "date": "2026-12-17T16:00:00Z",
     "snippet": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg"
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T15:21:16Z",
-    "snippet": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
   },
   {
     "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
@@ -630,14 +638,6 @@
     "date": "2026-12-14T21:38:06Z",
     "snippet": "The NemesIIS fallout is still very much in play.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-500x500.jpg"
-  },
-  {
-    "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
-    "url": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
-    "source": "ZDNet AI",
-    "date": "2026-12-14T19:05:23Z",
-    "snippet": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/f12f0ef6-446d-41ac-b649-ac3ebb91955b.jpg"
   },
   {
     "title": "Microsoft delivers fix for Windows 11 update fail – how to install it",
