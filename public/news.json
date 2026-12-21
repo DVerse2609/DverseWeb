@@ -1,5 +1,61 @@
 [
   {
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "source": "The Verge AI",
+    "date": "2026-12-21T14:00:00Z",
+    "snippet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
+    "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
+    "source": "ZDNet AI",
+    "date": "2026-12-21T13:35:56Z",
+    "snippet": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg"
+  },
+  {
+    "title": "When we look at AI all we see is ourselves",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "source": "The Verge AI",
+    "date": "2026-12-21T12:00:00Z",
+    "snippet": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+    "source": "Wired AI",
+    "date": "2026-12-21T12:00:00Z",
+    "snippet": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+    "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg"
+  },
+  {
+    "title": "Why People Hate Data Centers This Time Around",
+    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "source": "Wired AI",
+    "date": "2026-12-21T11:00:00Z",
+    "snippet": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg"
+  },
+  {
+    "title": "2026 Was the Year of ‘Too Big to Fire’",
+    "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+    "source": "Wired AI",
+    "date": "2026-12-21T11:00:00Z",
+    "snippet": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore.",
+    "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg"
+  },
+  {
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "source": "Wired AI",
+    "date": "2026-12-21T10:45:00Z",
+    "snippet": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg"
+  },
+  {
     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
     "source": "The Verge AI",
@@ -280,22 +336,6 @@
     "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
   },
   {
-    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-    "source": "Wired AI",
-    "date": "2026-12-18T10:30:00Z",
-    "snippet": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-    "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg"
-  },
-  {
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "source": "The Verge AI",
-    "date": "2026-12-18T02:01:55Z",
-    "snippet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch AI",
@@ -320,28 +360,12 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
   },
   {
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "source": "The Verge AI",
-    "date": "2026-12-17T21:56:23Z",
-    "snippet": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200"
-  },
-  {
     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
     "source": "Ars Technica",
     "date": "2026-12-17T21:45:45Z",
     "snippet": "OpenAI canceled plans to unveil the gadget this year.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg"
-  },
-  {
-    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "source": "Wired AI",
-    "date": "2026-12-17T21:19:42Z",
-    "snippet": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-    "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg"
   },
   {
     "title": "Mercor acknowledges customers paused projects after security incident",
@@ -384,28 +408,12 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-500x500.jpg"
   },
   {
-    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "source": "Wired AI",
-    "date": "2026-12-17T18:42:51Z",
-    "snippet": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
-  },
-  {
     "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "source": "TechCrunch AI",
     "date": "2026-12-17T18:29:37Z",
     "snippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
-  },
-  {
-    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-    "source": "Wired AI",
-    "date": "2026-12-17T18:16:09Z",
-    "snippet": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-    "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg"
   },
   {
     "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -622,14 +630,6 @@
     "date": "2026-12-15T08:24:23Z",
     "snippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
-  },
-  {
-    "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-    "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-    "source": "ZDNet AI",
-    "date": "2026-12-14T21:43:22Z",
-    "snippet": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg"
   },
   {
     "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
