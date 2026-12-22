@@ -1,5 +1,29 @@
 [
   {
+    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "source": "Wired AI",
+    "date": "2026-12-22T11:00:00Z",
+    "snippet": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
+  },
+  {
+    "title": "Meta Muses can now talk to each other",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source": "The Verge AI",
+    "date": "2026-12-22T10:41:22Z",
+    "snippet": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-22T10:00:00Z",
+    "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600"
+  },
+  {
     "title": "Nvidia scandal propels Congress to crack down on chip exports",
     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
     "source": "The Verge AI",
@@ -352,14 +376,6 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
   },
   {
-    "title": "Our favorite Installer things of 2026",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "source": "The Verge AI",
-    "date": "2026-12-19T13:00:00Z",
-    "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200"
-  },
-  {
     "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
     "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
     "source": "Wired AI",
@@ -470,14 +486,6 @@
     "date": "2026-12-18T16:00:00Z",
     "snippet": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
     "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
-  },
-  {
-    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "source": "Wired AI",
-    "date": "2026-12-18T12:00:00Z",
-    "snippet": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-    "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg"
   },
   {
     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -726,14 +734,6 @@
     "date": "2026-12-09T19:24:38Z",
     "snippet": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-500x500-1796841533.jpg"
-  },
-  {
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-09T14:54:05Z",
-    "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600"
   },
   {
     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
