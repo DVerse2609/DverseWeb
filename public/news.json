@@ -1,5 +1,45 @@
 [
   {
+    "title": "Meta is glasslighting me on smart glasses privacy",
+    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "source": "The Verge AI",
+    "date": "2026-12-23T12:30:00Z",
+    "snippet": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "No human in the loop",
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "source": "The Verge AI",
+    "date": "2026-12-23T12:00:00Z",
+    "snippet": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0%2C3.4453986148216%2C100%2C93.109202770357&w=1200"
+  },
+  {
+    "title": "This $99 phone has a vibe-codable OS",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source": "The Verge AI",
+    "date": "2026-12-23T10:39:56Z",
+    "snippet": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "source": "Wired AI",
+    "date": "2026-12-23T10:30:00Z",
+    "snippet": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg"
+  },
+  {
+    "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+    "source": "Wired AI",
+    "date": "2026-12-23T07:00:00Z",
+    "snippet": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+    "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg"
+  },
+  {
     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "source": "The Verge AI",
@@ -285,7 +325,7 @@
     "source": "ZDNet AI",
     "date": "2026-12-21T17:04:07Z",
     "snippet": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg"
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/controlkeyblueGettyImages-178489287.jpg"
   },
   {
     "title": "Earendil releases Pi Roam, an open source agentic operating system",
@@ -328,28 +368,12 @@
     "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
   },
   {
-    "title": "Instinct is the first AI agent given access to Amazon listings",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "source": "The Verge AI",
-    "date": "2026-12-21T14:00:00Z",
-    "snippet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
     "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/",
     "source": "ZDNet AI",
     "date": "2026-12-21T13:35:56Z",
     "snippet": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg"
-  },
-  {
-    "title": "When we look at AI all we see is ourselves",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-    "source": "The Verge AI",
-    "date": "2026-12-21T12:00:00Z",
-    "snippet": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
     "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
@@ -384,14 +408,6 @@
     "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg"
   },
   {
-    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "source": "The Verge AI",
-    "date": "2026-12-21T02:03:04Z",
-    "snippet": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "source": "TechCrunch AI",
@@ -422,22 +438,6 @@
     "date": "2026-12-20T10:30:00Z",
     "snippet": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
     "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg"
-  },
-  {
-    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-    "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-    "source": "Wired AI",
-    "date": "2026-12-19T13:00:00Z",
-    "snippet": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-    "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg"
-  },
-  {
-    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-    "source": "Wired AI",
-    "date": "2026-12-19T11:00:00Z",
-    "snippet": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-    "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg"
   },
   {
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
