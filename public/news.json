@@ -1,5 +1,85 @@
 [
   {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T22:19:38Z",
+    "snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T18:51:10Z",
+    "snippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+  },
+  {
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source": "Ars Technica",
+    "date": "2026-12-23T18:30:32Z",
+    "snippet": "Without good prompts, AI writes too many words too quickly.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg"
+  },
+  {
+    "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
+    "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+    "source": "ZDNet AI",
+    "date": "2026-12-23T17:29:40Z",
+    "snippet": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/c1b073ab-3a3a-490e-b11e-6347a0c4b6c9.jpg"
+  },
+  {
+    "title": "See the data behind our investigation of deaths at the border",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T17:00:00Z",
+    "snippet": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600"
+  },
+  {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T17:00:00Z",
+    "snippet": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600"
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T16:43:29Z",
+    "snippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
+  },
+  {
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "source": "The Verge AI",
+    "date": "2026-12-23T16:07:21Z",
+    "snippet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "The Verge AI",
+    "date": "2026-12-23T15:13:22Z",
+    "snippet": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Friend’s AI pendant is now $999 per month",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "source": "The Verge AI",
+    "date": "2026-12-23T14:03:21Z",
+    "snippet": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
     "title": "Meta is glasslighting me on smart glasses privacy",
     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
     "source": "The Verge AI",
@@ -48,11 +128,11 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100"
   },
   {
-    "title": "I tried Google Home’s big December update – now Santa is a command away",
+    "title": "I tried Google Home’s big December update – now Gemini gets to the point",
     "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
     "source": "ZDNet AI",
     "date": "2026-12-22T21:38:31Z",
-    "snippet": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+    "snippet": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg"
   },
   {
@@ -88,12 +168,12 @@
     "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif"
   },
   {
-    "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
+    "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
     "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
     "source": "ZDNet AI",
     "date": "2026-12-22T17:42:10Z",
     "snippet": "A new extension from the Electronic Freedom Foundation puts the kibosh on AI summaries in search results across most of the major browsers.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/EFF-Just-the-Links-browser-extension.jpg"
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-22-at-12.41.10-PM.png"
   },
   {
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -174,14 +254,6 @@
     "date": "2026-12-22T10:00:00Z",
     "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600"
-  },
-  {
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-    "source": "The Verge AI",
-    "date": "2026-12-21T23:05:26Z",
-    "snippet": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
     "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
@@ -280,14 +352,6 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600"
   },
   {
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "source": "The Verge AI",
-    "date": "2026-12-21T19:00:00Z",
-    "snippet": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "source": "TechCrunch AI",
@@ -325,7 +389,7 @@
     "source": "ZDNet AI",
     "date": "2026-12-21T17:04:07Z",
     "snippet": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/controlkeyblueGettyImages-178489287.jpg"
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg"
   },
   {
     "title": "Earendil releases Pi Roam, an open source agentic operating system",
@@ -342,14 +406,6 @@
     "date": "2026-12-21T16:42:11Z",
     "snippet": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
     "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024"
-  },
-  {
-    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "source": "The Verge AI",
-    "date": "2026-12-21T15:00:00Z",
-    "snippet": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
@@ -406,30 +462,6 @@
     "date": "2026-12-21T10:45:00Z",
     "snippet": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
     "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg"
-  },
-  {
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T01:00:00Z",
-    "snippet": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
-  },
-  {
-    "title": "‘Dune’ director says ‘there’s no AI in the film’",
-    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-20T21:48:42Z",
-    "snippet": "\"If it replaces human creativity, then there's a problem.\"",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
-  },
-  {
-    "title": "US Senate passes new chip export controls",
-    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-20T21:05:06Z",
-    "snippet": "The House could take up the bill on Monday.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
   },
   {
     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -616,14 +648,6 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg"
   },
   {
-    "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
-    "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
-    "source": "ZDNet AI",
-    "date": "2026-12-16T17:27:15Z",
-    "snippet": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
-  },
-  {
     "title": "Bots have taken over the internet. The data confirms it",
     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "source": "MIT Technology Review",
@@ -688,28 +712,12 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600"
   },
   {
-    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-14T10:00:00Z",
-    "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
-  },
-  {
     "title": "VMware now requires “entitlement-verified logins” to access support articles",
     "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
     "source": "Ars Technica Tech",
     "date": "2026-12-11T21:21:37Z",
     "snippet": "This will boost \"platform security,\" Broadcom tells Ars.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-500x500.jpg"
-  },
-  {
-    "title": "Why dim software factories are the way forward",
-    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "source": "MIT Technology Review",
-    "date": "2026-12-11T18:23:07Z",
-    "snippet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600"
   },
   {
     "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -790,13 +798,5 @@
     "date": "2026-12-03T19:28:02Z",
     "snippet": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-500x500-1753386908.jpg"
-  },
-  {
-    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "source": "Ars Technica",
-    "date": "2026-12-01T19:17:08Z",
-    "snippet": "New algorithm is wildly impractical. Here's why it matters anyway.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg"
   }
 ]
