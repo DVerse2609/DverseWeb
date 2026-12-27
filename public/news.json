@@ -1,5 +1,21 @@
 [
   {
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "source": "Wired AI",
+    "date": "2026-12-27T11:00:00Z",
+    "snippet": "Made in China? Not anymore.",
+    "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg"
+  },
+  {
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "source": "Wired AI",
+    "date": "2026-12-27T10:30:00Z",
+    "snippet": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg"
+  },
+  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "source": "TechCrunch AI",
@@ -368,14 +384,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800"
   },
   {
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "source": "Wired AI",
-    "date": "2026-12-21T21:52:38Z",
-    "snippet": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg"
-  },
-  {
     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
     "source": "Ars Technica",
@@ -470,14 +478,6 @@
     "date": "2026-12-21T13:35:56Z",
     "snippet": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Linux-7.4-release-holidays-penguin.jpg"
-  },
-  {
-    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-    "source": "Wired AI",
-    "date": "2026-12-21T12:00:00Z",
-    "snippet": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-    "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg"
   },
   {
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
