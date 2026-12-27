@@ -1,5 +1,21 @@
 [
   {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-27T19:32:22Z",
+    "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-27T17:00:00Z",
+    "snippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+  },
+  {
     "title": "Vibe Printing Is the Future of Manufacturing",
     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
     "source": "Wired AI",
@@ -408,14 +424,6 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-500x500-1797884939.jpg"
   },
   {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T20:14:47Z",
-    "snippet": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698"
-  },
-  {
     "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
     "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
     "source": "ZDNet AI",
@@ -438,14 +446,6 @@
     "date": "2026-12-21T19:42:34Z",
     "snippet": "The company said its six-week training pause did not apply to these releases.",
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg"
-  },
-  {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T19:30:00Z",
-    "snippet": "Pricing will remain the same for both models.",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
   },
   {
     "title": "Why biologists sense an AI reckoning ahead",
