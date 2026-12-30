@@ -1,5 +1,37 @@
 [
   {
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "source": "The Verge AI",
+    "date": "2026-12-30T13:00:00Z",
+    "snippet": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "The year AI hacked it all",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "source": "The Verge AI",
+    "date": "2026-12-30T12:00:00Z",
+    "snippet": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "source": "The Verge AI",
+    "date": "2026-12-30T11:00:48Z",
+    "snippet": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st,",
+    "image": null
+  },
+  {
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "source": "Wired AI",
+    "date": "2026-12-30T11:00:00Z",
+    "snippet": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+    "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif"
+  },
+  {
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch AI",
@@ -168,22 +200,6 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
   },
   {
-    "title": "The year AI broke our faith in the written world",
-    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-    "source": "The Verge AI",
-    "date": "2026-12-28T12:30:00Z",
-    "snippet": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
-    "title": "The AI race to where?",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-    "source": "The Verge AI",
-    "date": "2026-12-28T12:00:00Z",
-    "snippet": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "Math Drama Is Officially the Sexiest Drama",
     "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
     "source": "Wired AI",
@@ -280,14 +296,6 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
   },
   {
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "source": "The Verge AI",
-    "date": "2026-12-25T12:00:00Z",
-    "snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "source": "TechCrunch AI",
@@ -318,14 +326,6 @@
     "date": "2026-12-24T11:00:00Z",
     "snippet": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
     "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg"
-  },
-  {
-    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-    "source": "Wired AI",
-    "date": "2026-12-24T11:00:00Z",
-    "snippet": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-    "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg"
   },
   {
     "title": "AI is giving people an extreme case of future shock",
