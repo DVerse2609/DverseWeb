@@ -1,5 +1,29 @@
 [
   {
+    "title": "2026’s biggest power play",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source": "The Verge AI",
+    "date": "2026-12-31T12:00:00Z",
+    "snippet": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  },
+  {
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "source": "Wired AI",
+    "date": "2026-12-31T11:00:00Z",
+    "snippet": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+    "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg"
+  },
+  {
+    "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+    "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "source": "Wired AI",
+    "date": "2026-12-31T10:30:00Z",
+    "snippet": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+    "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg"
+  },
+  {
     "title": "How to use your Android phone one-handed: 6 settings that make it easier",
     "url": "https://www.zdnet.com/tech/android-phone-one-handed-features-accessibility/",
     "source": "ZDNet AI",
@@ -232,14 +256,6 @@
     "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261223_212726591.jpg"
   },
   {
-    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "source": "The Verge AI",
-    "date": "2026-12-28T15:13:10Z",
-    "snippet": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-  },
-  {
     "title": "2026 was the year that AI changed security forever",
     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "source": "Ars Technica",
@@ -328,14 +344,6 @@
     "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg"
   },
   {
-    "title": "You’ll Need to Update Your Phone More Often Now",
-    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-    "source": "Wired AI",
-    "date": "2026-12-26T10:00:00Z",
-    "snippet": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-    "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg"
-  },
-  {
     "title": "2026 was the year AI pace-quitting became a thing",
     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch AI",
@@ -366,14 +374,6 @@
     "date": "2026-12-24T15:00:00Z",
     "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
-  },
-  {
-    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-    "source": "Wired AI",
-    "date": "2026-12-24T11:00:00Z",
-    "snippet": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-    "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg"
   },
   {
     "title": "AI is giving people an extreme case of future shock",
